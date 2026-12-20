@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8ff">
+  <meta name="description" content="Ratnadeep Patil builds AI agents, verification tools, and full-stack applications. Explore Olyder, Synora, TermWise AI, and ContextGuard.">
+  <meta property="og:title" content="Ratnadeep Patil — AI & Full-stack Developer">
+  <meta property="og:description" content="Selected software postcards, from testing coding agents to keeping project decisions tied to their sources.">
+  <title>Ratnadeep Patil — AI &amp; Full-stack Developer</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/dm-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./main.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Ratnadeep Patil, back to top">
+        <span class="brand-badge" aria-hidden="true">RP</span>
+        <span class="brand-name">Ratnadeep Patil</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume-pill" href="./assets/resume.pdf" target="_blank" rel="noopener">
+        Résumé <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="scroll-meter" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="hero-intro" data-reveal>
+        <p class="hero-kicker"><span class="citrus-dot" aria-hidden="true"></span> AI &amp; FULL-STACK DEVELOPER · MUMBAI</p>
+        <h1 id="name">Ratnadeep <em>Patil.</em></h1>
+        <p class="hero-lead">
+          I build tools that help people answer three questions about software. What changed? Why did it change? Where can I check?
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-citrus" href="#work">Explore postcards <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-sky" href="https://github.com/Ratnadeep-2007">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="link-plain" href="./assets/resume.pdf" target="_blank" rel="noopener">Read résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <figure class="hero-stage-wrap" data-reveal>
+        <div class="stage" data-stage data-renderer="poster">
+          <div class="stage-hud stage-top">
+            <span class="stage-tag"><span class="citrus-dot" aria-hidden="true"></span> Provenance orbit</span>
+            <div class="stage-nodes" role="group" aria-label="Inspect system in 3D">
+              <button type="button" class="node-pill" data-node="0" aria-pressed="false" hidden>01 Olyder</button>
+              <button type="button" class="node-pill" data-node="1" aria-pressed="false" hidden>02 Synora</button>
+              <button type="button" class="node-pill" data-node="2" aria-pressed="false" hidden>03 TermWise</button>
+              <button type="button" class="node-pill" data-node="3" aria-pressed="false" hidden>04 ContextGuard</button>
+            </div>
+          </div>
+
+          <picture class="stage-poster">
+            <img src="./assets/hero-poster.webp" width="1200" height="580" alt="Architectural 3D model showing four project systems wired to a central provenance prism">
+          </picture>
+          <canvas aria-hidden="true"></canvas>
+
+          <div class="stage-hud stage-bottom">
+            <span class="stage-readout" data-readout>Four systems linked to a shared verification core</span>
+            <button type="button" class="expand-btn" data-expand aria-pressed="false" hidden>Expand formation</button>
+          </div>
+        </div>
+        <figcaption class="stage-caption">
+          <span>Scroll or drag to orbit · Select a node to inspect</span>
+          <span>Three.js studio</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="gallery region shell" id="work" aria-labelledby="work-title">
+      <div class="gallery-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="citrus-dot" aria-hidden="true"></span> Selected postcards</p>
+          <h2 id="work-title">Four projects in <em>orbit.</em></h2>
+        </div>
+        <p class="gallery-note">
+          Each project includes the problem I worked on, what I built, and a direct link to the public repository.
+        </p>
+      </div>
+
+      <div class="postcard-grid">
+        <article class="postcard card-sky card-olyder" id="olyder" data-reveal>
+          <div class="postcard-bar">
+            <span class="stamp">01 · VERIFIER</span>
+            <span class="postmark">OPEN-SOURCE DEVELOPER TOOLS</span>
+          </div>
+          <div class="postcard-split">
+            <div class="postcard-body">
+              <h3>Olyder</h3>
+              <p class="card-lede">Did the coding agent do what you asked? Olyder runs your acceptance checks and records the evidence for each verdict.</p>
+              <p class="stack">Python <span>·</span> CLI <span>·</span> ACP</p>
+              <details>
+                <summary>Project notes</summary>
+                <p>I built a workflow that starts with an explicit acceptance spec. Checks run in a repeatable order and produce HTML, Markdown, and JSON reports. An optional reviewer can assess the evidence, and a bounded repair loop can send failures back to a configured builder.</p>
+                <p>In the cart-pricing example, the same spec first catches a broken discount and then passes after the fix. That replay runs offline with zero model calls.</p>
+              </details>
+              <a class="card-link" href="https://github.com/Ratnadeep-2007/Olyder" aria-label="View source for Olyder">View source <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="card-visual visual-terminal">
+              <div class="terminal-window" aria-hidden="true">
+                <div class="terminal-top"><i></i><i></i><i></i><span>pricing-proof / replay</span></div>
+                <div class="terminal-lines">
+                  <p class="cmd"><b>$</b> olyder verify</p>
+                  <hr>
+                  <p><span>Expected total</span><b>75.00</b></p>
+                  <p><span>Observed total</span><b>100.00</b></p>
+                  <hr>
+                  <p class="fail"><span>× Discount regression</span><b>FAIL</b></p>
+                </div>
+              </div>
+              <figcaption>Illustration of the cart-pricing replay</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="postcard card-lilac card-synora" id="synora" data-reveal>
+          <div class="postcard-bar">
+            <span class="stamp">02 · MEMORY</span>
+            <span class="postmark">PROJECT MEMORY</span>
+          </div>
+          <figure class="card-visual visual-atlas">
+            <div class="atlas-board" aria-hidden="true">
+              <div class="atlas-inputs">
+                <span>Meeting note</span>
+                <span>Team message</span>
+                <span>Document</span>
+              </div>
+              <div class="atlas-links"><i></i><i></i><i></i></div>
+              <div class="atlas-core"><i aria-hidden="true"></i>Project Atlas</div>
+            </div>
+            <figcaption>Source-to-atlas diagram</figcaption>
+          </figure>
+          <div class="postcard-body">
+            <h3>Synora</h3>
+            <p class="card-lede">Meetings, messages, and documents feed a shared project memory. The decisions it records stay linked to their sources.</p>
+            <p class="stack">FastAPI <span>·</span> Next.js <span>·</span> Excalidraw</p>
+            <details>
+              <summary>Project notes</summary>
+              <p>I built a shared ingestion path for Google Meet, WhatsApp, and uploads, with validation, deduplication, and project routing. The Excalidraw Project Atlas is drawn from saved project evidence.</p>
+            </details>
+            <a class="card-link" href="https://github.com/Ratnadeep-2007/Synora" aria-label="View source for Synora">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="postcard card-cream card-termwise" id="termwise" data-reveal>
+          <div class="postcard-bar">
+            <span class="stamp">03 · LEDGER</span>
+            <span class="postmark">CASH-FLOW MODELING</span>
+          </div>
+          <figure class="card-visual visual-ledger">
+            <div class="ledger-card" aria-hidden="true">
+              <header><b>Cash position</b><span>Payment delay</span></header>
+              <div class="ledger-bars">
+                <i style="--h:36%"></i><i style="--h:66%"></i><i style="--h:48%"></i><i style="--h:24%"></i><i style="--h:18%"></i><i style="--h:54%"></i><i style="--h:80%"></i>
+              </div>
+              <footer><span>First payment</span><span>Final payment</span></footer>
+            </div>
+            <figcaption>Illustrative cash-flow scenario</figcaption>
+          </figure>
+          <div class="postcard-body">
+            <h3>TermWise AI</h3>
+            <p class="card-lede">What happens to a project’s cash position when payments arrive late or costs come due early?</p>
+            <p class="stack">Python <span>·</span> FastAPI <span>·</span> React</p>
+            <details>
+              <summary>Project notes</summary>
+              <p>I built a source-review step so users confirm payment terms before calculating. A Decimal-based ledger powers the cash timeline, stress scenarios, and a search across a defined range of advance-payment schedules.</p>
+            </details>
+            <a class="card-link" href="https://github.com/Ratnadeep-2007/TermWise-AI" aria-label="View source for TermWise AI">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="postcard card-sky-soft card-context" id="contextguard" data-reveal>
+          <div class="postcard-bar">
+            <span class="stamp">04 · REVIEW</span>
+            <span class="postmark">DECISION REVIEW</span>
+          </div>
+          <div class="postcard-split">
+            <div class="postcard-body">
+              <h3>ContextGuard</h3>
+              <p class="card-lede">A kickoff review tool that surfaces unanswered questions in project documents and keeps a record of how they were resolved.</p>
+              <p class="stack">Python <span>·</span> FastAPI <span>·</span> React <span>·</span> SQLite</p>
+              <details>
+                <summary>Project notes</summary>
+                <p>I built a review flow that links findings to source passages and checks that quoted text exists. Clarifications and open questions carry through to the kickoff brief.</p>
+              </details>
+              <a class="card-link" href="https://github.com/Ratnadeep-2007/ContextGurd" aria-label="View source for ContextGuard">View source <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="card-visual visual-review">
+              <div class="review-card" aria-hidden="true">
+                <span class="review-kicker">KICKOFF REVIEW</span>
+                <b>Who approves the handoff?</b>
+                <p class="review-quote">“Confirm the reporting owner before kickoff.”</p>
+                <span class="review-pill"><i aria-hidden="true"></i> Open question</span>
+              </div>
+              <figcaption>Illustrative review finding</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about region" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <figure class="portrait-card" data-reveal>
+          <div class="portrait-frame">
+            <img src="./assets/ratnadeep.jpeg" alt="Ratnadeep Patil" width="899" height="1600" loading="lazy">
+          </div>
+          <figcaption>
+            <span>Ratnadeep Patil</span>
+            <span class="loc-tag">Alibag / Mumbai, India</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="citrus-dot" aria-hidden="true"></span> About</p>
+          <h2 id="about-title">A bit about <em>me.</em></h2>
+          <p>I’m studying AI and machine learning at Universal AI University. I freelance alongside my coursework, building web apps and integrating AI features from the first client brief through delivery.</p>
+          <p>Across internships, I’ve worked on document approvals, inventory audit trails, and access control. Those projects shaped how I build agents today. I want a person to be able to inspect what the system did and find the source it used.</p>
+
+          <dl class="experience">
+            <div>
+              <dt>Freelance development <span>2026</span></dt>
+              <dd>Full-stack web apps and AI integrations</dd>
+            </div>
+            <div>
+              <dt>Exprivia <span>Dec 2025 – Jan 2026</span></dt>
+              <dd>Microsoft 365 automation and document approvals</dd>
+            </div>
+            <div>
+              <dt>Spider Smart Solutions <span>Apr – Jul 2025</span></dt>
+              <dd>Inventory software and audit history</dd>
+            </div>
+          </dl>
+
+          <a class="card-link" href="./assets/resume.pdf" target="_blank" rel="noopener">Read my résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact region shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card" data-reveal>
+        <p class="eyebrow"><span class="citrus-dot" aria-hidden="true"></span> Contact</p>
+        <h2 id="contact-title">Let’s talk <em>software.</em></h2>
+        <p class="contact-copy">For internships, freelance projects, or questions about my work, send me an email.</p>
+        <div class="contact-actions">
+          <a class="btn btn-plum" href="mailto:ratnadeepp2007@gmail.com" data-email>Email me <span aria-hidden="true">↗</span></a>
+          <button type="button" class="btn btn-citrus" data-copy hidden>Copy email</button>
+          <span class="copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <span class="footer-name">Ratnadeep Patil</span>
+    <div class="footer-links">
+      <a href="https://github.com/Ratnadeep-2007">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/ratnadeep-patil/">LinkedIn ↗</a>
+    </div>
+    <a class="footer-top" href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
